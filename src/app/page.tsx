@@ -42,7 +42,6 @@ export default function Page() {
   const addNewCourse = async (e: React.FormEvent) => {
   e.preventDefault();
   
-  // This log will appear in the Browser Console (F12 -> Console)
   console.log("Button clicked! Form submission started.");
 
   if (!titleInput.trim()) {
@@ -170,7 +169,6 @@ export default function Page() {
           </aside>
 
           <main className="lg:col-span-8 space-y-6">
-            {/* Welcome Section */}
             <div className="bg-[#0c0f17] border border-[#1e2738] rounded-2xl p-6">
               <h2 className="text-lg font-bold text-white">Welcome back, Aadesh</h2>
               <p className="text-xs text-slate-500 mt-1">Manage your active database entries below.</p>

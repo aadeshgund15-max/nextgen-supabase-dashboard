@@ -1,7 +1,7 @@
 @import "tailwindcss";
 
 @theme {
-  /* Extending theme configs natively inside Tailwind v4 */
+  
   --animate-fade-in: fadeIn 0.4s cubic-bezier(0.16, 1, 0.3, 1) forwards;
   --animate-fade-in-up: fadeInUp 0.5s cubic-bezier(0.16, 1, 0.3, 1) forwards;
 
@@ -21,7 +21,7 @@
   }
 }
 
-/* Custom base defaults matching the high-fidelity dark mode palette */
+
 @layer base {
   body {
     background-color: #070b11;
@@ -29,7 +29,7 @@
   }
 }
 
-/* Cyberpunk slider input optimizations for range elements */
+
 input[type="range"]::-webkit-slider-thumb {
   box-shadow: 0 0 10px rgba(34, 211, 238, 0.4);
   transition: transform 0.1s ease;
@@ -39,7 +39,7 @@ input[type="range"]::-webkit-slider-thumb:active {
   transform: scale(1.2);
 }
 
-/* Elegant dark custom scrollbar tracking for lists and textareas */
+
 ::-webkit-scrollbar {
   width: 8px;
   height: 8px;

@@ -1,7 +1,6 @@
 import { createServerClient } from '@supabase/ssr'
 import { cookies } from 'next/headers'
 
-// This function creates a secure server-side client connection
 export async function createClient() {
   const cookieStore = await cookies()
 
@@ -10,7 +9,6 @@ export async function createClient() {
     process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY!,
     {
       cookies: {
-        // Collects browser session identifiers safely on the server backend
         getAll() {
           return cookieStore.getAll()
         },
@@ -20,7 +18,7 @@ export async function createClient() {
               cookieStore.set(name, value, options)
             )
           } catch {
-            // Can be ignored safely inside server-only rendering contexts
+            console.error('Failed to set cookies:', cookiesToSet)
           }
         },
       },
